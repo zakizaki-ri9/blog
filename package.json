@@ -19,13 +19,13 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@resvg/resvg-js": "^2.6.2",
     "astro": "^6.4.8",
     "cheerio": "^1.2.0",
-    "satori": "^0.63.2",
-    "sharp": "^0.35.5"
+    "satori": "^0.66.0",
+    "sharp": "^0.35.6"
   },
   "packageManager": "pnpm@9.4.0+sha512.f549b8a52c9d2b8536762f99c0722205efc5af913e77835dbccc3b0b0b2ca9e7dc8022b78062c17291c48e88749c70ce88eb5a74f1fa8c4bf5e18bb46c8bd83a",
   "pnpm": {
